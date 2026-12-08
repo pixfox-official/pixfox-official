@@ -32,6 +32,7 @@
 *Currently Learning*
 
 ![C++](https://img.shields.io/badge/Learning_C%2B%2B-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
+![Haxe](https://img.shields.io/badge/Learning_Haxe-EA8220?style=flat-square&logo=haxe&logoColor=white)
 ![English](https://img.shields.io/badge/Learning_English-4285F4?style=flat-square)
 
 ### 🗺️ The Roadmap

@@ -8,7 +8,6 @@
   ],
   "stack": [
     { "icon": "linux", "label": "Linux" },
-    { "icon": "cpp", "label": "C++" },
     { "icon": "vuejs", "label": "Vue" }
   ]
 }

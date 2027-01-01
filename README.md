@@ -1,5 +1,3 @@
- <img align="right" src="github-metrics.svg" alt="GitHub Metrics" width="40%" />
-
 # 🦊 Hey, I'm PixFox!
 
 <p align="center">

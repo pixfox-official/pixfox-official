@@ -1,10 +1,6 @@
-# 🦊 Hey, I'm PixFox!
-
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/header.svg" alt="Pixel Howl animated header" />
 </p>
-
-### 🎬 Animation • 🐧 Linux • 🎨 Pixel Art
 
 <p align="center">
   <img width="80%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/card.svg" alt="PixFox GitHub statistics" />

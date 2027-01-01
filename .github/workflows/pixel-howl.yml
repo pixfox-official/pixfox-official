@@ -1,6 +1,12 @@
 name: Pixel profile
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/pixel-howl.yml"
+      - ".github/pixel-howl/**"
   schedule:
     - cron: "7 0,12 * * *"
   workflow_dispatch:

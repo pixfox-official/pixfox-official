@@ -1,0 +1,14 @@
+{
+  "title": "Hey, I'm PixFox!",
+  "tagline": "Animation • Linux • Pixel Art",
+  "companion": "PixFox",
+  "ai": [
+    { "icon": "openai", "label": "ChatGPT" },
+    { "icon": "mcp", "label": "MCP" }
+  ],
+  "stack": [
+    { "icon": "linux", "label": "Linux" },
+    { "icon": "cpp", "label": "C++" },
+    { "icon": "vuejs", "label": "Vue" }
+  ]
+}

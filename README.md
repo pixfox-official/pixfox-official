@@ -51,8 +51,11 @@
 ### 🧩 AI & Development Stack
 
 <p align="center">
-  <img width="48%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/ai.svg" alt="AI tools" />
-  <img width="48%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/stack.svg" alt="Development stack" />
+  <img width="100%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/ai.svg" alt="AI tools — large view" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/stack.svg" alt="Development stack — large view" />
 </p>
 
 ### 🗺️ The Roadmap

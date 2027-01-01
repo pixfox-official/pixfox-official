@@ -2,7 +2,15 @@
 
 # 🦊 Hey, I'm PixFox!
 
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/header.svg" alt="Pixel Howl animated header" />
+</p>
+
 ### 🎬 Animation • 🐧 Linux • 🎨 Pixel Art
+
+<p align="center">
+  <img width="80%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/card.svg" alt="PixFox GitHub statistics" />
+</p>
 
 > Just a fox with a computer, a bunch of pixels, and too many ideas. Making stickmen move, exploring Linux, and learning to code one step at a time. My PC might be old, but my imagination runs at 60 FPS. 🧡
 
@@ -40,6 +48,13 @@
 
 ![C++](https://img.shields.io/badge/Next_C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
+### 🧩 AI & Development Stack
+
+<p align="center">
+  <img width="48%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/ai.svg" alt="AI tools" />
+  <img width="48%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/stack.svg" alt="Development stack" />
+</p>
+
 ### 🗺️ The Roadmap
 
 - 🌱 Learn something new every day.
@@ -63,6 +78,10 @@ Have an idea, want to collaborate, or just want to say hello?
 I'm always happy to meet creative people and share ideas! 🧡
 
 ---
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/pixfox-official/pixfox-official/output/snake.svg" alt="Animated contribution snake" />
+</p>
 
 ### 🦊 Stay curious. Keep creating.
 
